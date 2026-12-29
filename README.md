@@ -279,23 +279,9 @@ Y-ось −Log10p: статистическая значимость (−log10 
 
 Так же мы получаем Exele file: [DEGs_amphipods.xlsx](https://github.com/user-attachments/files/36956132/DEGs_amphipods.xlsx)
 
-21044,"TRINITY_DN379266_c3_g1_i3","TRINITY_DN379266_c3_g1_i3",120.378587507171,-1.05806421413174,0.661744715384658,-1.59890088962283,0.109842626352102,0.669771840521524,0.174073115624454,"45351","XP_001618065.1 hypothetical protein NEMVEDRAFT_v1g67737 [Nematostella vectensis]",780,"gi|156317932|ref|XP_001618065.1| hypothetical protein NEMVEDRAFT_v1g67737 ","GO:0006414 translational elongation | GO:0006184 GTP catabolic process | GO:0009409 response to cold","GO:0005774 vacuolar membrane | GO:0048046 apoplast | GO:0009507 chloroplast | GO:0005730 nucleolus | GO:0005829 cytosol | GO:0009506 plasmodesma | GO:0005886 plasma membrane","GO:0003746 translation elongation factor activity | GO:0005525 GTP binding |
 
-21044 — идентификатор записи в базе.
+<img width="979" height="1563" alt="image" src="https://github.com/user-attachments/assets/f93e95d1-0664-43d4-a8de-bfaa85d8b838" />
 
-TRINITY_DN379266_c3_g1_i3 — идентификатор транскрипта/изоформы.
-
-Координаты (120.38, -1.06) и значения (0.66, -1.60, 0.11, 0.67, 0.17) — вероятно, положение в хромосоме или на карте.
-
-XP_001618065.1 — референс в базе RefSeq: гипотетический белок NEMVEDRAFT_v1g67737. 
-
-sigmaaldrich.com
-
-gi|156317932 — идентификатор в базе GenBank.
-
-780 — длина белка (аминокислоты).
-
-GO-термины — биологические процессы (например, трансляция, распад GTP, ответ на холод) и локализации (вакуолярная мембрана, плазмалемма, цитозоль и др.). 
 
 # Спасибо за прочтение!!!
 <img width="1408" height="2048" alt="image (1)" src="https://github.com/user-attachments/assets/f8804291-36a9-42f9-a080-6a65c0b54248" />
