@@ -269,5 +269,5 @@ Y-ось −Log10p: статистическая значимость (−log10 
 
 Так же мы получаем Exele file: [DEGs_amphipods.xlsx](https://github.com/user-attachments/files/36956132/DEGs_amphipods.xlsx)
 
-# Спасибо за прочтение
+# Спасибо за прочтение!!!
 <img width="1408" height="2048" alt="image (1)" src="https://github.com/user-attachments/assets/f8804291-36a9-42f9-a080-6a65c0b54248" />
