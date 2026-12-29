@@ -1,5 +1,5 @@
 # Воспроизводимые исследования в биологии
-## Репозиторый по "Реакция Eulimnogammarus verrucosus" из статьи Jakob, L., Vereshchagina, K.P., Tillmann, A. et al. Thermal reaction norms of key metabolic enzymes reflect divergent physiological and behavioral adaptations of closely related amphipod species. Sci Rep 11, 4562 (2021). https://doi.org/10.1038/s41598-021-83748-2
+## Репозиторий по "Реакция Eulimnogammarus verrucosus" из статьи Jakob, L., Vereshchagina, K.P., Tillmann, A. et al. Thermal reaction norms of key metabolic enzymes reflect divergent physiological and behavioral adaptations of closely related amphipod species. Sci Rep 11, 4562 (2021). https://doi.org/10.1038/s41598-021-83748-2
 ### Выполнил: Суслов Павел магистратура 1 курс 
 
 В этом репозитории будет находиться анализ анализ статьи _https://doi.org/10.1038/s41598-021-83748-2_ «Реакция байкальских (и прибайкальских) амфипод на постепенное повышение температуры (LT1024 / B24h)», а конкретно реакцию _Eulimnogammarus verrucosus_
@@ -17,7 +17,7 @@
 ```
 nano accessions.txt
 ```
-<img width="974" height="32" alt="image" src="https://github.com/user-attachments/assets/5dce24d0-5644-42bd-a841-1f5f70d6ec28" />
+
 Вводим данные:
 SRR8205837
 SRR8205838
@@ -60,10 +60,15 @@ shapiro.test(test_table$`CS.activity/COX.activity`)
 wilcox.test(test_table$`CS.activity/COX.activity`)
 ```
 (Скрипт можно оптимизировать, сократив повторение)
+
 <img width="974" height="600" alt="image" src="https://github.com/user-attachments/assets/a773166b-b594-4ac2-a2c9-60763b316e82" />
+
 <img width="974" height="268" alt="image" src="https://github.com/user-attachments/assets/6ba57dcc-c6f6-4f61-bb11-d21ab475a276" />
+
 <img width="870" height="316" alt="image" src="https://github.com/user-attachments/assets/d025e642-f443-417a-94e5-56988dbdb09f" />
+
 <img width="974" height="147" alt="image" src="https://github.com/user-attachments/assets/24302fb0-7612-4726-a146-cb034b9b1b36" />
+
 <img width="828" height="228" alt="image" src="https://github.com/user-attachments/assets/0ebc216c-7f17-43ce-af5f-63e1d0ce6f96" />
 
 ### Построение графиков в R
