@@ -239,6 +239,9 @@ align_and_estimate_abundance.pl --transcripts GSE129069_EveBCdTP1_ani.fasta --se
 --samples_file Eve_samples.txt --est_method salmon --trinity_mode --output_dir . --thread_count 2
 --SS_lib_type FR
 ```
+
+Получаем файл Eve.isoform.counts.matrix
+
 ### Анализ дифференциальной экспрессии в R
 
 Есть способ облегчить работу с программой **PuTTY**, для этого потребуется скачать программу **Filezilla**
